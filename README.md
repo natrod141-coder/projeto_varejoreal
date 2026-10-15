@@ -53,3 +53,13 @@ A maioria das associações descobertas apresentou um *Lift* concentrado entre 2
 
 ## Exportação de Resultados
 O pipeline não se encerra apenas em gráficos visuais e análises em tela. Para conectar os achados com a equipe de negócios, o script limpa automaticamente a formatação técnica das listas e exporta um arquivo `.csv` codificado adequadamente para softwares de planilha como o Excel, garantindo aplicabilidade imediata das regras na tomada de decisão gerencial.
+
+## Tecnologias Utilizadas
+- **Python** (Pandas)
+- **Mineração de padrões:** MLxtend (Apriori, FP-Growth) e pyECLAT
+- **Visualização:** Matplotlib, Seaborn
+
+## Como Reproduzir
+1. Coloque o dataset `varejo_brasil_long.csv` na raiz do projeto (arquivos de dados brutos são ignorados pelo Git).
+2. Instale as dependências: `pip install pandas matplotlib seaborn mlxtend pyECLAT jupyter`.
+3. Execute o notebook `pipeline.ipynb`. As regras finais são exportadas em `regras_associacao_varejo.csv`.
